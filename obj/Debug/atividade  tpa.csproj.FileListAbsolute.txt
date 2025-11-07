@@ -1,0 +1,8 @@
+C:\Users\isaqu\Desktop\atividade  tpa\bin\Debug\atividade  tpa.exe.config
+C:\Users\isaqu\Desktop\atividade  tpa\bin\Debug\atividade  tpa.exe
+C:\Users\isaqu\Desktop\atividade  tpa\bin\Debug\atividade  tpa.pdb
+C:\Users\isaqu\Desktop\atividade  tpa\obj\Debug\atividade  tpa.csproj.AssemblyReference.cache
+C:\Users\isaqu\Desktop\atividade  tpa\obj\Debug\atividade  tpa.csproj.CoreCompileInputs.cache
+C:\Users\isaqu\Desktop\atividade  tpa\obj\Debug\atividade  tpa.exe
+C:\Users\isaqu\Desktop\atividade  tpa\obj\Debug\atividade  tpa.pdb
+C:\Users\isaqu\Desktop\atividade  tpa\obj\Debug\atividade  tpa.exe.config
